@@ -9,4 +9,11 @@ public class Avaliacao {
     public String comentario;
     public Usuario usuario;
     public boolean aprovado;
+
+    public void exibir(){
+        System.out.println(usuario.nome);
+        System.out.println(estrelas + " estrelas" + " " + titulo);
+        System.out.println(data);
+        System.out.println(comentario);
+    }
 }
