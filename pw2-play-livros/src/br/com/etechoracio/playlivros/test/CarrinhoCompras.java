@@ -3,6 +3,7 @@ package br.com.etechoracio.playlivros.test;
 import br.com.etechoracio.playlivros.enums.VersaoEnum;
 import br.com.etechoracio.playlivros.model.Livro;
 
+import java.time.LocalDate;
 import java.time.LocalTime;
 
 
@@ -17,6 +18,7 @@ public class CarrinhoCompras {
         primeiroLivro.versao = VersaoEnum.INTEGRAL;
         primeiroLivro.preco = 29.90;
         primeiroLivro.resumo = "Explora como os hábitos funcionam e como podem ser transformados.";
+        primeiroLivro.dataLancamento = LocalDate.of(2026,05,25);
         primeiroLivro.exibir();
 
         Livro segundoLivro = new Livro();
@@ -28,6 +30,7 @@ public class CarrinhoCompras {
         segundoLivro.versao = VersaoEnum.RESUMIDA;
         segundoLivro.preco = 24.90;
         segundoLivro.resumo = "Mostra como a mentalidade de crescimento pode impactar o sucesso.";
+        segundoLivro.dataLancamento = LocalDate.of(2026,01,04);
         segundoLivro.exibir();
 
         // Terceiro livro
@@ -40,6 +43,7 @@ public class CarrinhoCompras {
         terceiroLivro.versao = VersaoEnum.INTEGRAL;
         terceiroLivro.preco = 19.90;
         terceiroLivro.resumo = "Ensina conceitos fundamentais sobre educação financeira.";
+        terceiroLivro.dataLancamento = LocalDate.of(2026,04,05);
         terceiroLivro.exibir();
 
     }
